@@ -1,0 +1,14 @@
+[theme]
+primaryColor        = "#0072CE"        # Siemens blue
+backgroundColor     = "#FFFFFF"
+secondaryBackgroundColor = "#F0F4F8"
+textColor           = "#1A1A2E"
+font                = "sans serif"
+
+[server]
+headless            = true             # required for cloud / Docker
+enableCORS          = false
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats    = false
