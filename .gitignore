@@ -1,0 +1,42 @@
+# Wind Turbine Structural Analysis Tool — .gitignore
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Generated outputs (too large for git; regenerate with run_analysis.py)
+output/*.png
+output/*.csv
+output/run_log.txt
+
+# SCADA data (may be large; use generate_scada_data.py for test data)
+data/*.csv
+data/*.xlsx
+
+# pytest artefacts
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# IDE / OS files
+.idea/
+.vscode/
+*.DS_Store
+Thumbs.db
+*.swp
+
+# MATLAB artefacts
+matlab/*.asv
+matlab/slprj/
+
+# Keep output directory placeholder
+!output/.gitkeep

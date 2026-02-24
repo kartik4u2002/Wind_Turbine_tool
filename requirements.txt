@@ -1,0 +1,14 @@
+# Wind Turbine Structural Analysis Tool — Python Dependencies
+# Install with:  pip install -r requirements.txt
+
+# Core scientific computing
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+
+# Testing
+pytest>=7.4
+pytest-cov>=4.1
+
+# Optional: nice test output
+pytest-tb>=0.1

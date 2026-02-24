@@ -1,0 +1,23 @@
+{
+  "site": {
+    "name": "Bangalore_Wind_Site_01",
+    "mean_wind_speed": 7.6,
+    "turbulence_intensity": 0.15,
+    "air_density": 1.225,
+    "terrain_category": "II"
+  },
+  "turbine": {
+    "rotor_diameter": 130,
+    "hub_height": 120,
+    "rated_thrust": 1200000
+  },
+  "tower": {
+    "outer_diameter": 4.5,
+    "wall_thickness": 0.035,
+    "youngs_modulus": 210e9,
+    "yield_strength": 355e6
+  },
+  "design": {
+    "safety_factor": 1.35
+  }
+}
